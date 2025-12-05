@@ -1,0 +1,156 @@
+---
+title: Upcoming Services
+description: Discover the innovative services Danoy2025 is developing
+---
+
+## Preview of Our Services
+
+Danoy2025 is developing a suite of digital services designed to streamline workflows and enhance productivity for businesses and individuals. While we're still in development, we can share some insights into the innovative solutions we're building.
+
+<Columns cols={2}>
+  <Card title="Core Platform" icon="layers" href="#">
+    A comprehensive digital platform that integrates multiple tools and services into a unified experience.
+  </Card>
+  <Card title="Collaboration Tools" icon="users" href="#">
+    Advanced tools for team collaboration and project management.
+  </Card>
+  <Card title="Analytics Dashboard" icon="bar-chart" href="#">
+    Powerful analytics and insights to help users make data-driven decisions.
+  </Card>
+  <Card title="Integration APIs" icon="plug" href="#">
+    Flexible APIs for seamless integration with existing systems and workflows.
+  </Card>
+</Columns>
+
+## Key Features in Development
+
+<Tabs>
+  <Tab title="User Interface" icon="monitor">
+    We're creating an intuitive, responsive interface that works seamlessly across all devices and screen sizes.
+    
+    <Expandable title="Design Principles" default-open="false">
+      - Clean, modern aesthetic
+      - Intuitive navigation and workflows
+      - Accessibility compliance
+      - Performance optimization
+    </Expandable>
+  </Tab>
+  <Tab title="Security" icon="shield">
+    Security is paramount in our development. We're implementing multi-layer security measures to protect user data and ensure privacy.
+    
+    <Expandable title="Security Measures" default-open="false">
+      - End-to-end encryption
+      - Secure authentication methods
+      - Regular security audits
+      - Compliance with industry standards
+    </Expandable>
+  </Tab>
+</Tabs>
+
+## Technology Stack
+
+<Steps>
+  <Step title="Frontend" icon="code">
+    Modern web technologies including React and TypeScript for robust, scalable user interfaces.
+  </Step>
+  <Step title="Backend" icon="server">
+    Cloud-native architecture using microservices and containerization for reliability and scalability.
+  </Step>
+  <Step title="Database" icon="database">
+    High-performance databases with advanced querying and real-time capabilities.
+  </Step>
+  <Step title="Infrastructure" icon="cloud">
+    Distributed cloud infrastructure ensuring global availability and performance.
+  </Step>
+</Steps>
+
+## Integration Capabilities
+
+Our services are designed to work seamlessly with existing tools and platforms. We're building comprehensive APIs that allow for easy integration and automation.
+
+<CodeGroup tabs="REST API,Webhook Integration">
+  ````javascript
+  // Example API usage
+  const response = await fetch('/api/v1/resources', {
+    method: 'GET',
+    headers: {
+      'Authorization': `Bearer ${token}`,
+      'Content-Type': 'application/json'
+    }
+  });
+  const data = await response.json();
+  console.log('Retrieved resources:', data);
+  ````
+  ````javascript
+  // Webhook configuration example
+  const webhookConfig = {
+    url: 'https://your-app.com/webhook',
+    events: ['resource.created', 'resource.updated'],
+    secret: 'your-webhook-secret'
+  };
+  
+  // Register webhook
+  fetch('/api/v1/webhooks', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(webhookConfig)
+  });
+  ````
+</CodeGroup>
+
+## Beta Access Program
+
+<Callout kind="info">
+  We're planning a beta access program for select users to test our services before the full public launch.
+</Callout>
+
+<ExpandableGroup>
+  <Expandable title="Beta Program Benefits" default-open="false">
+    - Early access to new features
+    - Direct feedback channel to our development team
+    - Priority support and assistance
+    - Opportunity to influence product direction
+  </Expandable>
+  <Expandable title="Eligibility Requirements" default-open="false">
+    - Active participation in testing and feedback
+    - Commitment to providing detailed bug reports
+    - Willingness to participate in user interviews
+    - Compliance with our beta testing agreement
+  </Expandable>
+</ExpandableGroup>
+
+## Performance and Scalability
+
+We're building our services with performance and scalability in mind from the ground up. Our architecture is designed to handle growing user bases and increasing data volumes without compromising speed or reliability.
+
+| Metric | Target | Current Status |
+|--------|--------|----------------|
+| Response Time | `<100ms` | In development |
+| Uptime | `>99.9%` | Architected |
+| Concurrent Users | `>100k` | Planned |
+| Data Storage | `Scalable` | Implemented |
+
+## Roadmap Highlights
+
+<Steps>
+  <Step title="Q1 2024" icon="calendar">
+    Core platform development and initial testing phase.
+  </Step>
+  <Step title="Q2 2024" icon="calendar">
+    Beta program launch and user feedback collection.
+  </Step>
+  <Step title="Q3 2024" icon="calendar">
+    Feature refinement and performance optimization.
+  </Step>
+  <Step title="Q4 2024" icon="calendar">
+    Public launch and full service availability.
+  </Step>
+</Steps>
+
+## Stay Informed
+
+As we continue developing our services, we'll update this documentation with more detailed information. Subscribe to our updates to be the first to know about new features and launch announcements.
+
+<Callout kind="success">
+  We're working hard to bring you innovative solutions that will transform how you work and interact with technology.
+</Callout>

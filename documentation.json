@@ -1,0 +1,74 @@
+{
+  "name": "Danoy2025 Documentation",
+  "initialRoute": "introduction",
+  "primaryColor": "#7b7b7b",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              }
+            ]
+          },
+          {
+            "group": "About Us",
+            "icon": "info",
+            "pages": [
+              {
+                "title": "Company Overview",
+                "path": "company-overview",
+                "icon": "building"
+              },
+              {
+                "title": "Upcoming Services",
+                "path": "upcoming-services",
+                "icon": "rocket"
+              }
+            ]
+          },
+          {
+            "group": "Contact",
+            "icon": "mail",
+            "pages": [
+              {
+                "title": "Contact Information",
+                "path": "contact",
+                "icon": "message-square"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}
